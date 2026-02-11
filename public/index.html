@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Chat en tiempo real</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            Chat en tiempo real
+        </div>
+
+        <ul id="mensajes" class="chat-messages"></ul>
+
+        <form id="formulario" class="chat-form">
+            <input id="input" autocomplete="off" placeholder="Escribe un mensaje...">
+            <button>Enviar</button>
+        </form>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+</body>
